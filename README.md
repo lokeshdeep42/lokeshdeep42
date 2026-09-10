@@ -147,8 +147,8 @@ and the graph badly understates your activity.
 
 ## 🏆 Achievements
 
-- Delivered production AI systems as a freelance engineer across several private client repositories
-- Built and shipped a full RAG pipeline to Azure App Service with automated evaluation gating in CI
+- Delivered production AI systems as a freelance engineer across several private client repositories.
+- Built and shipped a full RAG pipeline to Azure App Service with automated evaluation gating in CI.
 
 <!--
 Thin section by design — better sparse and true than padded. Add certifications,
