@@ -31,9 +31,9 @@ Day to day I work on **LeadTecSFC** at CGS India, a multi-tenant manufacturing e
 - **M.Tech, Computer Science and Data Science** — KIET Engineering College, Coringa *(2024 – Present)*
 - **B.Tech, Computer Science and Data Science** — Pragati Engineering College, Surampalem *(2021 – 2024)*
 
-**🎯 Looking for** — GenAI / LLM engineering roles, freelance builds, and collaborators on agentic systems
+**🎯 Looking for** — GenAI / LLM engineering roles, freelance builds, and collaborators on agentic systems.
 
-**⚡ Interests** — Raspberry Pi projects, gadgets and electronics tinkering, agent architectures
+**⚡ Interests** — Raspberry Pi projects, gadgets and electronics tinkering, agent architectures.
 
 **😄 Fun fact** — Easy-going by default. Hard to rattle, which turns out to be useful when a production agent starts hallucinating at 2am.
 
